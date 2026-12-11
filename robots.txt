@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deving-in-progress.github.io/sitemap-index.xml
