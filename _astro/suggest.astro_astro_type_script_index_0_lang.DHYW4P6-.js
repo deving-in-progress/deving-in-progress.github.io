@@ -1,1 +1,0 @@
-import{n as e}from"./analytics.Pw4MXUWd.js";document.getElementById(`suggest-form`)?.addEventListener(`submit`,t=>{let n=new FormData(t.currentTarget).get(`kind`);e(`suggest_submitted`,{kind:typeof n==`string`?n:`unknown`})});
